@@ -13,7 +13,7 @@ This is an add on repository for the pen plotting bot with mechanical and softwa
 <h4>
     <a href="https://www.youtube.com/watch?v=KgujtE1zDqk">View Demo</a>
   <span> · </span>
-    <a href="https://cad.onshape.com/documents/94f0b3225bc3cee80dd6bd7f/w/86bde690ac0739bb1e270967/e/8b0488b3bb58129bb2a0aa1e">CAD Model</a>
+    <a href="https://cad.onshape.com/documents/2a44a4c947eeb41d6c9d16aa/w/670d5bf5b7f936a3d41257d2/e/6d6bc7e2868354ec2e260599?renderMode=0&uiState=6b2fed37e959146899cca9ba">CAD Model</a>
   </h4>
 </div>
 
